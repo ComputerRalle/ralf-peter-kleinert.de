@@ -1003,26 +1003,16 @@
     margin-right: 0;
   }
 }
-.support-blogartikel .support-blogartikel-box {
-  width: 910px;
-  max-width: 100%;
-  margin: 10px auto 10px 0;
-  background-color: rgba(0, 0, 0, 0.55);
-}
-.support-blogartikel .support-blogartikel-inhalt {
-  padding: 20px;
-}
-.support-blogartikel h2 {
-  margin: 0 0 20px;
-}
-.support-blogartikel h3 {
+.support-blogartikel h3.u-text {
   margin: 24px 0 10px;
   font-size: 1.5rem;
 }
-.support-blogartikel p {
-  margin: 10px 0;
-}
-.support-blogartikel a {
+.support-blogartikel .u-btn {
+  padding: 0;
+  font-size: inherit;
   white-space: normal;
   overflow-wrap: anywhere;
+}
+.support-blogartikel .u-text-8 {
+  font-weight: 400;
 }
